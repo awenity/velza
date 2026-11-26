@@ -3,12 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="theme-color" content="#56989B" />
   <title>VELZA — Sip. Savour. Smile. | Bahawalpur</title>
   <meta name="description" content="VELZA Artisanal Café in Model Town B, Bahawalpur. Specialty Coffee, Premium Food & Fresh Desserts Crafted Daily. Open 12:00 PM – 12:00 AM." />
-  <meta property="og:title" content="VELZA Artisanal Café — Bahawalpur" />
-  <meta property="og:description" content="Sip. Savour. Smile. Specialty coffee, steaks, burgers, and fresh desserts at Fateh Chowk, Model Town B, Bahawalpur." />
-  <meta property="og:type" content="website" />
 
   <!-- Google Fonts: Cormorant Garamond, Plus Jakarta Sans & Amiri -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -222,97 +218,86 @@
     ======================================================================= -->
     <div id="page-home" data-page="home" class="page-view">
       
-      <!-- Hero Banner -->
-      <section class="relative pt-10 pb-14 sm:pt-16 sm:pb-24 bg-gradient-to-b from-velza-teal via-velza-teal to-velza-deep text-velza-cream overflow-hidden">
-        <div class="pointer-events-none absolute -top-24 -right-24 w-80 h-80 sm:w-[28rem] sm:h-[28rem] rounded-full bg-white/10 blur-3xl"></div>
-        <div class="pointer-events-none absolute -bottom-24 -left-24 w-80 h-80 sm:w-[28rem] sm:h-[28rem] rounded-full bg-velza-darker/45 blur-3xl"></div>
+      <!-- Netflix-Paused Style Full-Bleed Cinematic Hero Banner -->
+      <section class="relative min-h-[82vh] sm:min-h-[88vh] flex items-end pb-12 pt-24 sm:pb-20 sm:pt-32 bg-velza-charcoal text-velza-cream overflow-hidden">
+        <!-- Full-Bleed Atmospheric Background Image -->
+        <img 
+          src="cover.jpg" 
+          onerror="this.onerror=null;this.src='outside entrance.jpg';" 
+          alt="VELZA Artisanal Café Interior Lounge in Bahawalpur" 
+          class="absolute inset-0 w-full h-full object-cover object-center scale-[1.03] transition-transform duration-1000 select-none"
+        />
 
-        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+        <!-- Netflix-Paused Multi-Layered Vignette Overlays -->
+        <!-- 1. Left-to-Right Directional Gradient for Crisp Typography Contrast -->
+        <div class="pointer-events-none absolute inset-0 bg-gradient-to-r from-velza-charcoal/95 via-velza-charcoal/80 to-velza-charcoal/35 sm:via-velza-charcoal/70 sm:to-velza-charcoal/15"></div>
+        <!-- 2. Top-to-Bottom Subtle Header Vignette -->
+        <div class="pointer-events-none absolute inset-x-0 top-0 h-32 bg-gradient-to-b from-velza-charcoal/70 to-transparent"></div>
+        <!-- 3. Bottom-to-Top Grounded Cinematic Fade -->
+        <div class="pointer-events-none absolute inset-x-0 bottom-0 h-56 sm:h-64 bg-gradient-to-t from-velza-charcoal via-velza-charcoal/75 to-transparent"></div>
+
+        <!-- Lower-Left Netflix-Paused Editorial Stage -->
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
+          <div class="max-w-2xl text-left">
             
-            <!-- Left Column: Brand Identity & Primary Actions -->
-            <div class="lg:col-span-7 text-center lg:text-left">
-              <!-- Frameless Original Logo -->
-              <div class="flex justify-center lg:justify-start mb-5 sm:mb-6">
-                <img 
-                  src="logo.webp" 
-                  alt="VELZA Artisanal Café" 
-                  onerror="this.onerror=null;this.src='https://placehold.co/320x240/56989B/F6F8F7?text=VELZA';"
-                  class="velza-logo w-44 sm:w-56 md:w-64 h-auto object-contain select-none"
-                />
-              </div>
+            <!-- Editorial Brand Eyebrow (Logo Removed from Hero) -->
+            <div class="inline-flex items-center gap-2.5 mb-3 sm:mb-4">
+              <span class="w-1 h-4 rounded-full bg-velza-gold"></span>
+              <span class="text-[11px] sm:text-xs font-bold uppercase tracking-[0.22em] text-velza-goldlight">
+                Bahawalpur Flagship · Artisanal Café
+              </span>
+            </div>
 
-              <!-- Location Pill -->
-              <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-velza-darker/45 text-xs sm:text-sm text-velza-cream/95 mb-4">
-                <svg class="w-3.5 h-3.5 text-velza-goldlight shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <!-- Cinematic Display Headline -->
+            <h1 class="font-display text-5xl sm:text-6xl md:text-7xl font-bold tracking-tight text-white leading-[1.04] drop-shadow-sm mb-3.5 sm:mb-4">
+              Sip. <span class="text-velza-goldlight italic font-semibold">Savour.</span> Smile.
+            </h1>
+
+            <!-- Netflix-Style Metadata & Rating Strip -->
+            <div class="flex flex-wrap items-center gap-x-2.5 gap-y-1.5 text-xs sm:text-sm font-medium text-velza-cream/90 mb-4 sm:mb-5">
+              <span class="inline-flex items-center gap-1 text-emerald-400 font-bold">
+                <svg class="w-3.5 h-3.5 fill-amber-400 text-amber-400" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                <span>5.0 Google Rated</span>
+              </span>
+              <span class="text-white/35">•</span>
+              <span>12:00 PM – 12:00 AM</span>
+              <span class="text-white/35">•</span>
+              <span class="px-2 py-0.5 rounded-md border border-white/25 bg-white/10 text-[11px] font-semibold tracking-wide text-white">
+                Specialty Coffee
+              </span>
+              <span class="px-2 py-0.5 rounded-md border border-white/25 bg-white/10 text-[11px] font-semibold tracking-wide text-white">
+                Steaks &amp; Desserts
+              </span>
+              <span class="hidden sm:inline text-white/35">•</span>
+              <span class="hidden sm:inline text-velza-cream/80">Model Town B</span>
+            </div>
+
+            <!-- Concise Synopsis Paragraph -->
+            <p class="text-sm sm:text-base md:text-lg text-velza-cream/90 leading-relaxed max-w-xl mb-6 sm:mb-8">
+              Specialty coffee, gourmet steaks, artisan burgers, and fresh desserts crafted daily at Fateh Chowk, Model Town B, Bahawalpur.
+            </p>
+
+            <!-- Netflix-Style Primary & Secondary Action Buttons -->
+            <div class="flex flex-col sm:flex-row flex-wrap items-stretch sm:items-center gap-3">
+              <a href="#menu" onclick="navigateTo('menu'); return false;" class="min-h-[48px] inline-flex items-center justify-center gap-2.5 px-7 py-3.5 rounded-xl bg-white text-velza-charcoal font-bold text-sm sm:text-base shadow-xl hover:bg-velza-cream transition-all active:scale-[0.98]">
+                <svg class="w-4 h-4 fill-velza-charcoal text-velza-charcoal" viewBox="0 0 24 24"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+                <span>Explore Full Menu</span>
+              </a>
+
+              <a href="https://wa.me/923127099198" target="_blank" rel="noopener noreferrer" class="min-h-[48px] inline-flex items-center justify-center gap-2.5 px-6 py-3.5 rounded-xl bg-white/15 hover:bg-white/25 text-white font-semibold text-sm sm:text-base backdrop-blur-md border border-white/15 transition-all active:scale-[0.98]">
+                <svg class="w-4 h-4 text-velza-goldlight shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
+                </svg>
+                <span>Order on WhatsApp</span>
+              </a>
+
+              <a href="#visit" onclick="navigateTo('visit'); return false;" class="min-h-[48px] inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-xl bg-velza-charcoal/65 hover:bg-velza-charcoal/85 text-velza-cream font-semibold text-sm backdrop-blur-md border border-white/15 transition-all active:scale-[0.98]">
+                <svg class="w-4 h-4 text-velza-goldlight shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
                   <path stroke-linecap="round" stroke-linejoin="round" d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" />
                   <circle cx="12" cy="10" r="3" />
                 </svg>
-                <span>Fateh Chowk, Model Town B, Bahawalpur • 12 PM – 12 AM</span>
-              </div>
-
-              <h1 class="font-display text-4xl sm:text-5xl md:text-6xl font-bold tracking-tight text-white leading-[1.1] mb-4">
-                Sip. <span class="text-velza-goldlight italic">Savour.</span> Smile.
-              </h1>
-
-              <p class="max-w-xl mx-auto lg:mx-0 text-sm sm:text-lg text-velza-cream/90 leading-relaxed mb-7">
-                Specialty coffee, gourmet steaks, artisan burgers, and fresh desserts crafted daily in the heart of Bahawalpur.
-              </p>
-
-              <!-- Primary & Social Action Buttons -->
-              <div class="flex flex-col sm:flex-row flex-wrap items-stretch sm:items-center justify-center lg:justify-start gap-3">
-                <a href="#menu" onclick="navigateTo('menu'); return false;" class="min-h-[48px] inline-flex items-center justify-center gap-2.5 px-7 py-3.5 rounded-2xl bg-velza-cream text-velza-charcoal font-bold text-sm sm:text-base shadow-lg hover:bg-white transition-all active:scale-[0.98]">
-                  <span>Explore Full Menu</span>
-                  <svg class="w-4 h-4 text-velza-teal" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
-                    <path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14" />
-                    <path stroke-linecap="round" stroke-linejoin="round" d="m12 5 7 7-7 7" />
-                  </svg>
-                </a>
-
-                <a href="https://wa.me/923127099198" target="_blank" rel="noopener noreferrer" class="min-h-[48px] inline-flex items-center justify-center gap-2.5 px-6 py-3.5 rounded-2xl bg-velza-darker hover:bg-velza-charcoal text-white font-semibold text-sm sm:text-base shadow-lg transition-all active:scale-[0.98]">
-                  <svg class="w-4 h-4 text-velza-goldlight shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                    <path stroke-linecap="round" stroke-linejoin="round" d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
-                  </svg>
-                  <span>Order on WhatsApp</span>
-                </a>
-
-                <a href="https://www.instagram.com/velzapakistan/" target="_blank" rel="noopener noreferrer" class="min-h-[48px] inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-2xl bg-white/15 hover:bg-white/25 text-white font-semibold text-sm backdrop-blur-xs transition-all active:scale-[0.98]">
-                  <svg class="w-4 h-4 text-velza-goldlight shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
-                    <rect width="20" height="20" x="2" y="2" rx="5" ry="5" />
-                    <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
-                    <line x1="17.5" x2="17.51" y1="6.5" y2="6.5" />
-                  </svg>
-                  <span>Instagram</span>
-                </a>
-              </div>
-            </div>
-
-            <!-- Right Column: Generous Portrait Storefront Editorial Card -->
-            <div class="lg:col-span-5 max-w-md mx-auto w-full">
-              <div class="group relative rounded-3xl overflow-hidden bg-velza-darker shadow-2xl aspect-[4/5]">
-                <img 
-                  src="outside entrance.jpg" 
-                  onerror="this.onerror=null;this.src='https://placehold.co/600x750/21484E/F6F8F7?text=VELZA+Artisanal+Cafe';" 
-                  alt="VELZA Artisanal Café Storefront in Model Town B, Bahawalpur" 
-                  class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-700"
-                />
-                <div class="absolute inset-0 bg-gradient-to-t from-velza-charcoal/90 via-velza-charcoal/20 to-transparent"></div>
-                <div class="absolute inset-x-0 bottom-0 p-5 sm:p-6 text-white">
-                  <div class="flex items-center justify-between gap-3">
-                    <div>
-                      <span class="inline-block text-[11px] font-bold uppercase tracking-widest text-velza-goldlight">Model Town B Flagship</span>
-                      <h2 class="font-display text-2xl font-bold text-white mt-0.5">VELZA Artisanal Café</h2>
-                      <p class="text-xs text-velza-cream/80 mt-1">Near Ghalla Mandi Gate No. 1, Fateh Chowk</p>
-                    </div>
-                    <a href="#visit" onclick="navigateTo('visit'); return false;" aria-label="Directions and Reservation" class="w-11 h-11 rounded-2xl bg-velza-gold text-velza-charcoal flex items-center justify-center shrink-0 hover:bg-velza-goldlight transition-colors shadow-md">
-                      <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
-                        <path stroke-linecap="round" stroke-linejoin="round" d="M7 17 17 7" />
-                        <path stroke-linecap="round" stroke-linejoin="round" d="M7 7h10v10" />
-                      </svg>
-                    </a>
-                  </div>
-                </div>
-              </div>
+                <span>Reserve &amp; Directions</span>
+              </a>
             </div>
 
           </div>
@@ -320,38 +305,133 @@
       </section>
 
       <!-- Mobile-First Main Menu Highlights Section -->
-      <section class="py-12 sm:py-20 bg-velza-cream">
+      <section class="py-12 sm:py-16 bg-velza-darker text-velza-cream border-b border-white/10">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-6 sm:mb-9">
+          <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8">
             <div>
-              <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-velza-light text-velza-teal text-xs font-bold uppercase tracking-widest mb-2">
-                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 3v18m9-9H3"/></svg>
-                <span>Main Menu Highlights</span>
+              <span class="inline-block px-3 py-1 rounded-full bg-white/10 text-velza-goldlight text-xs font-bold uppercase tracking-widest mb-2">
+                Curated Highlights
               </span>
-              <h2 class="font-display text-3xl sm:text-4xl font-bold text-velza-charcoal">
-                Signature Favorites at VELZA
+              <h2 class="font-display text-3xl sm:text-4xl font-bold text-white">
+                Explore by Category
               </h2>
-              <p class="text-velza-slate text-sm sm:text-base mt-1 max-w-xl">
-                Order our most-loved coffees, steaks, burgers, and desserts directly, or explore our complete 90+ item menu.
-              </p>
             </div>
-            <a href="#menu" onclick="navigateTo('menu'); return false;" class="hidden sm:inline-flex min-h-[46px] items-center justify-center gap-2 px-6 py-2.5 rounded-full bg-velza-teal hover:bg-velza-deep text-white font-bold text-sm shadow-xs transition-all shrink-0">
-              <span>Full Menu</span>
+            <a href="#menu" onclick="navigateTo('menu'); return false;" class="min-h-[44px] inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-full bg-velza-gold hover:bg-velza-goldlight text-velza-charcoal font-bold text-xs sm:text-sm transition-all self-start sm:self-auto">
+              <span>View Full Menu</span>
               <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14"/><path stroke-linecap="round" stroke-linejoin="round" d="m12 5 7 7-7 7"/></svg>
             </a>
           </div>
 
-          <!-- Dynamic Featured Main Items Grid -->
-          <div id="home-featured-menu" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3.5 sm:gap-4">
-            <!-- Rendered dynamically via renderHomeFeaturedMenu() -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-5">
+            <a href="#menu?cat=coffee-tea" onclick="navigateTo('menu', { cat: 'coffee-tea' }); return false;" class="group p-6 rounded-3xl bg-white/5 hover:bg-white/10 border border-white/10 transition-all flex flex-col justify-between gap-4">
+              <div>
+                <span class="text-xs font-bold uppercase tracking-widest text-velza-goldlight">Espresso &amp; Matcha</span>
+                <h3 class="font-display text-2xl font-bold text-white mt-1">Specialty Coffee &amp; Tea</h3>
+                <p class="text-xs sm:text-sm text-velza-cream/75 mt-1.5">Iced Spanish lattes, ceremonial matcha, frappes, and artisanal hot brews.</p>
+              </div>
+              <span class="text-xs font-bold text-velza-goldlight group-hover:translate-x-1 transition-transform inline-flex items-center gap-1.5">
+                <span>From Rs. 299</span>
+                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14"/><path stroke-linecap="round" stroke-linejoin="round" d="m12 5 7 7-7 7"/></svg>
+              </span>
+            </a>
+
+            <a href="#menu?cat=cold-beverages" onclick="navigateTo('menu', { cat: 'cold-beverages' }); return false;" class="group p-6 rounded-3xl bg-white/5 hover:bg-white/10 border border-white/10 transition-all flex flex-col justify-between gap-4">
+              <div>
+                <span class="text-xs font-bold uppercase tracking-widest text-velza-goldlight">Chilled Bar</span>
+                <h3 class="font-display text-2xl font-bold text-white mt-1">Chillers, Smoothies &amp; Shakes</h3>
+                <p class="text-xs sm:text-sm text-velza-cream/75 mt-1.5">Thick loaded shakes, fruit smoothies, mint margaritas, and sparkling refreshers.</p>
+              </div>
+              <span class="text-xs font-bold text-velza-goldlight group-hover:translate-x-1 transition-transform inline-flex items-center gap-1.5">
+                <span>From Rs. 499</span>
+                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14"/><path stroke-linecap="round" stroke-linejoin="round" d="m12 5 7 7-7 7"/></svg>
+              </span>
+            </a>
+
+            <a href="#menu?cat=savory-mains" onclick="navigateTo('menu', { cat: 'savory-mains' }); return false;" class="group p-6 rounded-3xl bg-white/5 hover:bg-white/10 border border-white/10 transition-all flex flex-col justify-between gap-4">
+              <div>
+                <span class="text-xs font-bold uppercase tracking-widest text-velza-goldlight">Kitchen &amp; Grill</span>
+                <h3 class="font-display text-2xl font-bold text-white mt-1">Steaks, Burgers &amp; Pasta</h3>
+                <p class="text-xs sm:text-sm text-velza-cream/75 mt-1.5">Tender black pepper &amp; mushroom steaks, smash burgers, club sandwiches, and creamy pasta.</p>
+              </div>
+              <span class="text-xs font-bold text-velza-goldlight group-hover:translate-x-1 transition-transform inline-flex items-center gap-1.5">
+                <span>From Rs. 399</span>
+                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14"/><path stroke-linecap="round" stroke-linejoin="round" d="m12 5 7 7-7 7"/></svg>
+              </span>
+            </a>
+
+            <a href="#menu?cat=desserts-bakery" onclick="navigateTo('menu', { cat: 'desserts-bakery' }); return false;" class="group p-6 rounded-3xl bg-white/5 hover:bg-white/10 border border-white/10 transition-all flex flex-col justify-between gap-4">
+              <div>
+                <span class="text-xs font-bold uppercase tracking-widest text-velza-goldlight">Sweet Bakery</span>
+                <h3 class="font-display text-2xl font-bold text-white mt-1">Waffles, Brownies &amp; Cakes</h3>
+                <p class="text-xs sm:text-sm text-velza-cream/75 mt-1.5">Warm Belgian waffles, gooey fudge brownies, cheesecakes, stuffed cookies, and celebration cakes.</p>
+              </div>
+              <span class="text-xs font-bold text-velza-goldlight group-hover:translate-x-1 transition-transform inline-flex items-center gap-1.5">
+                <span>From Rs. 399</span>
+                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14"/><path stroke-linecap="round" stroke-linejoin="round" d="m12 5 7 7-7 7"/></svg>
+              </span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Signature Pours Editorial Showcase (Proper Portrait Aspect-[4/5] Cards, Zero Tiny Cropping) -->
+      <section class="py-14 sm:py-20 bg-velza-cream">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8 sm:mb-10">
+            <div>
+              <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-velza-light text-velza-teal text-xs font-bold uppercase tracking-widest mb-2">
+                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 3v18m9-9H3"/></svg>
+                <span>Signature Pours</span>
+              </span>
+              <h2 class="font-display text-3xl sm:text-4xl font-bold text-velza-charcoal">
+                Crafted to Sip &amp; Savour
+              </h2>
+              <p class="text-velza-slate text-sm sm:text-base mt-1.5 max-w-xl">
+                Our house-favorite chilled creations photographed right at our Bahawalpur brew bar.
+              </p>
+            </div>
+            <a href="#menu" onclick="navigateTo('menu'); return false;" class="min-h-[44px] inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-full bg-white hover:bg-velza-light text-velza-darker font-bold text-xs sm:text-sm shadow-xs border border-velza-teal/20 transition-all self-start sm:self-auto">
+              <span>Browse All 90+ Items</span>
+              <svg class="w-4 h-4 text-velza-teal" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14"/><path stroke-linecap="round" stroke-linejoin="round" d="m12 5 7 7-7 7"/></svg>
+            </a>
           </div>
 
-          <!-- Prominent Full-Width Mobile & Desktop Full Menu CTA -->
-          <div class="mt-7 sm:mt-9 flex flex-col sm:flex-row items-center justify-center gap-3">
-            <a href="#menu" onclick="navigateTo('menu'); return false;" class="w-full sm:w-auto min-h-[50px] inline-flex items-center justify-center gap-2.5 px-8 py-3.5 rounded-2xl bg-velza-darker hover:bg-velza-charcoal text-white font-bold text-sm sm:text-base shadow-md transition-all active:scale-[0.98]">
-              <span>View Full Menu (90+ Items)</span>
-              <svg class="w-4 h-4 text-velza-goldlight" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14"/><path stroke-linecap="round" stroke-linejoin="round" d="m12 5 7 7-7 7"/></svg>
-            </a>
+          <div class="max-w-xl mx-auto">
+            <!-- Portrait Card: Strawberry Matcha -->
+            <article class="group bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-xl border border-velza-teal/15 transition-all flex flex-col">
+              <div class="relative aspect-[4/5] w-full overflow-hidden bg-velza-light">
+                <img 
+                  src="Mtcha berry.png" 
+                  onerror="this.onerror=null;this.src='https://placehold.co/800x1000/2F636A/F6F8F7?text=Velza+Matcha+Berry';" 
+                  alt="Velza Matcha Berry — Strawberry Matcha" 
+                  class="w-full h-full object-cover object-center group-hover:scale-[1.03] transition-transform duration-500"
+                />
+                <button type="button" onclick="openLightbox(5)" aria-label="Expand Strawberry Matcha Photo" class="absolute top-4 right-4 w-10 h-10 rounded-full bg-velza-charcoal/55 hover:bg-velza-teal text-white backdrop-blur-xs flex items-center justify-center transition-colors">
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
+                </button>
+              </div>
+              <div class="p-5 sm:p-7 flex-1 flex flex-col justify-between gap-4">
+                <div>
+                  <div class="flex items-center justify-between gap-2">
+                    <span class="text-xs font-bold uppercase tracking-widest text-velza-teal">Matcha Bar</span>
+                    <span class="font-display text-xl sm:text-2xl font-bold text-velza-darker">Rs. 699</span>
+                  </div>
+                  <h3 class="font-display text-2xl font-bold text-velza-charcoal mt-1">Strawberry Matcha</h3>
+                  <p class="text-sm text-velza-slate mt-1.5 leading-relaxed">
+                    Layered ceremonial green matcha whisked over velvet cream and crushed strawberry compote.
+                  </p>
+                </div>
+                <div class="flex items-center gap-3 pt-1">
+                  <button type="button" onclick="addToCart('strawberry-matcha')" class="flex-1 min-h-[48px] px-5 py-3 rounded-2xl bg-velza-teal hover:bg-velza-deep text-white font-bold text-sm shadow-sm transition-all active:scale-[0.98] inline-flex items-center justify-center gap-2">
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><line x1="12" x2="12" y1="5" y2="19"/><line x1="5" x2="19" y1="12" y2="12"/></svg>
+                    <span>Add to Order Tray</span>
+                  </button>
+                  <a href="#menu?cat=coffee-tea" onclick="navigateTo('menu', { cat: 'coffee-tea' }); return false;" class="min-h-[48px] px-4 py-3 rounded-2xl bg-velza-light hover:bg-velza-teal/15 text-velza-darker font-semibold text-xs sm:text-sm inline-flex items-center justify-center transition-colors">
+                    Matcha Menu
+                  </a>
+                </div>
+              </div>
+            </article>
           </div>
         </div>
       </section>
@@ -369,13 +449,12 @@
               </h2>
             </div>
             <a href="#gallery" onclick="navigateTo('gallery'); return false;" class="min-h-[44px] inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-full bg-velza-teal hover:bg-velza-deep text-white font-bold text-xs sm:text-sm transition-all self-start sm:self-auto">
-              <span>View All 5 Photos</span>
+              <span>View All 6 Photos</span>
               <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14"/><path stroke-linecap="round" stroke-linejoin="round" d="m12 5 7 7-7 7"/></svg>
             </a>
           </div>
 
           <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch">
-            <!-- cover.jpg = Main Dining Lounge -->
             <div class="lg:col-span-7 relative rounded-3xl overflow-hidden bg-velza-light aspect-[16/10] shadow-sm group">
               <img 
                 src="cover.jpg" 
@@ -391,7 +470,6 @@
               </div>
             </div>
 
-            <!-- date spot.jpg = The Butterfly Corner -->
             <div class="lg:col-span-5 relative rounded-3xl overflow-hidden bg-velza-light aspect-[4/5] lg:aspect-auto shadow-sm group">
               <img 
                 src="date spot.jpg" 
@@ -427,7 +505,7 @@
 
             <div class="lg:col-span-5 flex flex-col sm:flex-row lg:flex-col gap-3">
               <a href="#reviews" onclick="navigateTo('reviews'); return false;" class="min-h-[48px] px-6 py-3.5 rounded-2xl bg-velza-gold hover:bg-velza-goldlight text-velza-charcoal font-bold text-sm inline-flex items-center justify-center gap-2 transition-all">
-                <span>Read All Google Reviews</span>
+                <span>Read All 6 Google Reviews</span>
                 <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14"/><path stroke-linecap="round" stroke-linejoin="round" d="m12 5 7 7-7 7"/></svg>
               </a>
               <a href="#visit" onclick="navigateTo('visit'); return false;" class="min-h-[48px] px-6 py-3.5 rounded-2xl bg-white/10 hover:bg-white/20 text-white font-semibold text-sm inline-flex items-center justify-center gap-2 transition-all">
@@ -553,10 +631,10 @@
               Inside VELZA Bahawalpur
             </span>
             <h1 class="font-display text-3xl sm:text-5xl font-bold text-white">
-              The Space &amp; Brew Bar
+              The Space &amp; Signature Pours
             </h1>
             <p class="text-sm sm:text-base text-velza-cream/85 mt-2 max-w-2xl">
-              Explore our Fateh Chowk storefront, Main Dining Lounge, Butterfly Corner, and artisanal espresso counter in full proportion.
+              Explore our Fateh Chowk storefront, Main Dining Lounge, Butterfly Corner, espresso counter, and handcrafted cold beverages in full proportion.
             </p>
           </div>
 
@@ -569,9 +647,9 @@
 
       <section class="py-10 sm:py-16">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <!-- Featured Wide Architectural Shot: cover.jpg = Main Dining Lounge -->
+          <!-- Featured Wide Architectural Shot: cover.jpg (Main Dining Lounge) -->
           <div class="mb-6 sm:mb-8">
-            <button type="button" onclick="openLightbox(1)" class="group relative w-full rounded-3xl overflow-hidden bg-velza-deep shadow-md aspect-[16/10] sm:aspect-[16/9] text-left focus:outline-none focus:ring-2 focus:ring-velza-teal">
+            <button type="button" onclick="openLightbox(0)" class="group relative w-full rounded-3xl overflow-hidden bg-velza-deep shadow-md aspect-[16/10] sm:aspect-[16/9] text-left focus:outline-none focus:ring-2 focus:ring-velza-teal">
               <img 
                 src="cover.jpg" 
                 onerror="this.onerror=null;this.src='https://placehold.co/1200x675/2F636A/F6F8F7?text=Main+Dining+Lounge';" 
@@ -590,20 +668,10 @@
             </button>
           </div>
 
-          <!-- 4 Architectural & Brew Bar Portrait Cards in Proper Aspect-[4/5] Ratio -->
-          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 sm:gap-6">
-            <!-- outside entrance.jpg -->
-            <button type="button" onclick="openLightbox(0)" class="group relative rounded-3xl overflow-hidden bg-velza-deep shadow-md aspect-[4/5] text-left focus:outline-none focus:ring-2 focus:ring-velza-teal">
-              <img src="outside entrance.jpg" onerror="this.onerror=null;this.src='https://placehold.co/600x750/21484E/F6F8F7?text=Storefront';" alt="VELZA Artisanal Café Entrance" class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500" />
-              <div class="absolute inset-0 bg-gradient-to-t from-velza-charcoal/85 via-velza-charcoal/15 to-transparent"></div>
-              <div class="absolute inset-x-0 bottom-0 p-5 text-white">
-                <span class="text-[11px] font-bold uppercase tracking-widest text-velza-goldlight">Exterior</span>
-                <h3 class="font-display text-xl font-bold mt-0.5">VELZA Artisanal Café Entrance</h3>
-              </div>
-            </button>
-
-            <!-- date spot.jpg = The Butterfly Corner -->
-            <button type="button" onclick="openLightbox(2)" class="group relative rounded-3xl overflow-hidden bg-velza-deep shadow-md aspect-[4/5] text-left focus:outline-none focus:ring-2 focus:ring-velza-teal">
+          <!-- Portrait Cards in Proper Aspect-[4/5] Ratio -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-6">
+            <!-- date spot.jpg -->
+            <button type="button" onclick="openLightbox(1)" class="group relative rounded-3xl overflow-hidden bg-velza-deep shadow-md aspect-[4/5] text-left focus:outline-none focus:ring-2 focus:ring-velza-teal">
               <img src="date spot.jpg" onerror="this.onerror=null;this.src='https://placehold.co/600x750/2F636A/F6F8F7?text=Butterfly+Corner';" alt="The Butterfly Corner" class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500" />
               <div class="absolute inset-0 bg-gradient-to-t from-velza-charcoal/85 via-velza-charcoal/15 to-transparent"></div>
               <div class="absolute inset-x-0 bottom-0 p-5 text-white">
@@ -613,7 +681,7 @@
             </button>
 
             <!-- counter 01.jpg -->
-            <button type="button" onclick="openLightbox(3)" class="group relative rounded-3xl overflow-hidden bg-velza-deep shadow-md aspect-[4/5] text-left focus:outline-none focus:ring-2 focus:ring-velza-teal">
+            <button type="button" onclick="openLightbox(2)" class="group relative rounded-3xl overflow-hidden bg-velza-deep shadow-md aspect-[4/5] text-left focus:outline-none focus:ring-2 focus:ring-velza-teal">
               <img src="counter 01.jpg" onerror="this.onerror=null;this.src='https://placehold.co/600x750/56989B/F6F8F7?text=Espresso+Bar';" alt="Espresso & Brew Bar" class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500" />
               <div class="absolute inset-0 bg-gradient-to-t from-velza-charcoal/85 via-velza-charcoal/15 to-transparent"></div>
               <div class="absolute inset-x-0 bottom-0 p-5 text-white">
@@ -623,12 +691,32 @@
             </button>
 
             <!-- counter 02.jpg -->
-            <button type="button" onclick="openLightbox(4)" class="group relative rounded-3xl overflow-hidden bg-velza-deep shadow-md aspect-[4/5] text-left focus:outline-none focus:ring-2 focus:ring-velza-teal">
+            <button type="button" onclick="openLightbox(3)" class="group relative rounded-3xl overflow-hidden bg-velza-deep shadow-md aspect-[4/5] text-left focus:outline-none focus:ring-2 focus:ring-velza-teal">
               <img src="counter 02.jpg" onerror="this.onerror=null;this.src='https://placehold.co/600x750/2F636A/F6F8F7?text=Coffee+Counter';" alt="Artisanal Coffee Counter" class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500" />
               <div class="absolute inset-0 bg-gradient-to-t from-velza-charcoal/85 via-velza-charcoal/15 to-transparent"></div>
               <div class="absolute inset-x-0 bottom-0 p-5 text-white">
                 <span class="text-[11px] font-bold uppercase tracking-widest text-velza-goldlight">Specialty Beans</span>
                 <h3 class="font-display text-xl font-bold mt-0.5">Artisanal Coffee Counter</h3>
+              </div>
+            </button>
+
+            <!-- Mtcha berry.png -->
+            <button type="button" onclick="openLightbox(4)" class="group relative rounded-3xl overflow-hidden bg-velza-deep shadow-md aspect-[4/5] text-left focus:outline-none focus:ring-2 focus:ring-velza-teal">
+              <img src="Mtcha berry.png" onerror="this.onerror=null;this.src='https://placehold.co/600x750/56989B/F6F8F7?text=Matcha+Berry';" alt="Signature Matcha Berry" class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500" />
+              <div class="absolute inset-0 bg-gradient-to-t from-velza-charcoal/85 via-velza-charcoal/15 to-transparent"></div>
+              <div class="absolute inset-x-0 bottom-0 p-5 text-white">
+                <span class="text-[11px] font-bold uppercase tracking-widest text-velza-goldlight">Rs. 699</span>
+                <h3 class="font-display text-xl font-bold mt-0.5">Signature Matcha Berry</h3>
+              </div>
+            </button>
+
+            <!-- outside entrance.jpg (Used once here as exterior reference) -->
+            <button type="button" onclick="openLightbox(5)" class="group relative rounded-3xl overflow-hidden bg-velza-deep shadow-md aspect-[4/5] text-left focus:outline-none focus:ring-2 focus:ring-velza-teal">
+              <img src="outside entrance.jpg" onerror="this.onerror=null;this.src='https://placehold.co/600x750/21484E/F6F8F7?text=Storefront';" alt="VELZA Artisanal Café Entrance" class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500" />
+              <div class="absolute inset-0 bg-gradient-to-t from-velza-charcoal/85 via-velza-charcoal/15 to-transparent"></div>
+              <div class="absolute inset-x-0 bottom-0 p-5 text-white">
+                <span class="text-[11px] font-bold uppercase tracking-widest text-velza-goldlight">Exterior</span>
+                <h3 class="font-display text-xl font-bold mt-0.5">VELZA Artisanal Café Entrance</h3>
               </div>
             </button>
           </div>
@@ -765,16 +853,15 @@
             <!-- Proper Portrait/Landscape Visual Landmarks -->
             <div class="lg:col-span-6 grid grid-cols-1 sm:grid-cols-2 gap-4">
               <button type="button" onclick="openLightbox(0)" class="group relative rounded-3xl overflow-hidden bg-velza-deep shadow-md aspect-[4/5] text-left focus:outline-none">
-                <img src="outside entrance.jpg" onerror="this.onerror=null;this.src='https://placehold.co/600x750/21484E/F6F8F7?text=VELZA+Entrance';" alt="VELZA Storefront Entrance" class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500" />
+                <img src="cover.jpg" onerror="this.onerror=null;this.src='https://placehold.co/600x750/21484E/F6F8F7?text=Main+Dining+Lounge';" alt="VELZA Main Dining Lounge" class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500" />
                 <div class="absolute inset-0 bg-gradient-to-t from-velza-charcoal/85 via-transparent to-transparent"></div>
                 <div class="absolute inset-x-0 bottom-0 p-4 text-white">
-                  <span class="text-[10px] font-bold uppercase tracking-widest text-velza-goldlight">Exterior Landmark</span>
-                  <p class="font-display text-lg font-bold">Storefront Entrance</p>
+                  <span class="text-[10px] font-bold uppercase tracking-widest text-velza-goldlight">Main Seating Hall</span>
+                  <p class="font-display text-lg font-bold">Main Dining Lounge</p>
                 </div>
               </button>
 
-              <!-- date spot.jpg = The Butterfly Corner -->
-              <button type="button" onclick="openLightbox(2)" class="group relative rounded-3xl overflow-hidden bg-velza-deep shadow-md aspect-[4/5] text-left focus:outline-none">
+              <button type="button" onclick="openLightbox(1)" class="group relative rounded-3xl overflow-hidden bg-velza-deep shadow-md aspect-[4/5] text-left focus:outline-none">
                 <img src="date spot.jpg" onerror="this.onerror=null;this.src='https://placehold.co/600x750/2F636A/F6F8F7?text=Butterfly+Corner';" alt="Butterfly Corner Seating" class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500" />
                 <div class="absolute inset-0 bg-gradient-to-t from-velza-charcoal/85 via-transparent to-transparent"></div>
                 <div class="absolute inset-x-0 bottom-0 p-4 text-white">
@@ -821,7 +908,7 @@
                 <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
                   <div>
                     <label for="res-name" class="block text-xs font-semibold uppercase tracking-wider text-velza-cream/90 mb-1.5">Your Name *</label>
-                    <input type="text" id="res-name" required placeholder="e.g., Usman Tariq" class="w-full min-h-[46px] px-4 py-2.5 rounded-xl bg-white/15 text-white placeholder-white/60 text-sm focus:outline-none focus:ring-2 focus:ring-velza-goldlight" />
+                    <input type="text" id="res-name" required placeholder="e.g., Zarrar Ahmed" class="w-full min-h-[46px] px-4 py-2.5 rounded-xl bg-white/15 text-white placeholder-white/60 text-sm focus:outline-none focus:ring-2 focus:ring-velza-goldlight" />
                   </div>
                   <div>
                     <label for="res-guests" class="block text-xs font-semibold uppercase tracking-wider text-velza-cream/90 mb-1.5">Number of Guests *</label>
@@ -837,7 +924,7 @@
                 <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
                   <div>
                     <label for="res-date" class="block text-xs font-semibold uppercase tracking-wider text-velza-cream/90 mb-1.5">Preferred Date *</label>
-                    <input type="date" id="res-date" required class="w-full min-h-[46px] px-4 py-2.5 rounded-xl bg-white/15 text-white [color-scheme:dark] text-sm focus:outline-none focus:ring-2 focus:ring-velza-goldlight" />
+                    <input type="date" id="res-date" required class="w-full min-h-[46px] px-4 py-2.5 rounded-xl bg-white/15 text-white text-sm focus:outline-none focus:ring-2 focus:ring-velza-goldlight" />
                   </div>
                   <div>
                     <label for="res-time" class="block text-xs font-semibold uppercase tracking-wider text-velza-cream/90 mb-1.5">Preferred Time *</label>
@@ -1003,7 +1090,7 @@
         </div>
         <div>
           <label for="order-customer-name" class="block text-[11px] font-bold uppercase tracking-wider text-velza-slate mb-1">Your Name (Optional)</label>
-          <input type="text" id="order-customer-name" placeholder="e.g., Usman" class="w-full min-h-[42px] px-3 py-2 rounded-xl bg-white text-xs sm:text-sm text-velza-charcoal placeholder-velza-slate/50 border border-velza-teal/20 focus:outline-none focus:ring-2 focus:ring-velza-teal" />
+          <input type="text" id="order-customer-name" placeholder="e.g., Zarrar" class="w-full min-h-[42px] px-3 py-2 rounded-xl bg-white text-xs sm:text-sm text-velza-charcoal placeholder-velza-slate/50 border border-velza-teal/20 focus:outline-none focus:ring-2 focus:ring-velza-teal" />
         </div>
       </div>
 
@@ -1037,7 +1124,7 @@
   <!-- ==================== FULL-SCREEN PHOTO LIGHTBOX MODAL ==================== -->
   <div id="photo-lightbox" class="fixed inset-0 z-50 hidden bg-velza-charcoal/95 backdrop-blur-md flex flex-col justify-between p-4 sm:p-6">
     <div class="flex items-center justify-between text-white max-w-5xl w-full mx-auto">
-      <span id="lightbox-counter" class="text-xs sm:text-sm font-semibold text-velza-goldlight tracking-wider">1 / 5</span>
+      <span id="lightbox-counter" class="text-xs sm:text-sm font-semibold text-velza-goldlight tracking-wider">1 / 6</span>
       <button type="button" onclick="closeLightbox()" class="w-11 h-11 rounded-full bg-white/15 hover:bg-white/25 text-white flex items-center justify-center transition-colors" aria-label="Close Gallery">
         <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
           <path stroke-linecap="round" stroke-linejoin="round" d="M18 6 6 18M6 6l12 12" />
@@ -1077,11 +1164,6 @@
     // 1. Gallery Photos Catalog
     const galleryPhotos = [
       {
-        src: "outside entrance.jpg",
-        title: "VELZA Artisanal Café Entrance",
-        subtitle: "Fateh Chowk, near Ghalla Mandi Gate No. 1, Model Town B, Bahawalpur"
-      },
-      {
         src: "cover.jpg",
         title: "Main Dining Lounge",
         subtitle: "Warm sage & teal seating hall designed for relaxed gatherings"
@@ -1100,6 +1182,16 @@
         src: "counter 02.jpg",
         title: "Artisanal Coffee Counter",
         subtitle: "House-roasted VELZA coffee bags, syrups, and freshly pulled espresso"
+      },
+      {
+        src: "Mtcha berry.png",
+        title: "Signature Matcha Berry",
+        subtitle: "Strawberry Matcha — Fresh, creamy & refreshing (Rs. 699)"
+      },
+      {
+        src: "outside entrance.jpg",
+        title: "VELZA Artisanal Café Entrance",
+        subtitle: "Fateh Chowk, near Ghalla Mandi Gate No. 1, Model Town B, Bahawalpur"
       }
     ];
 
@@ -1336,16 +1428,6 @@
       { id: "water-bottle", name: "Water", category: "cakes-addons", subCategory: "Other Dips", price: 60 }
     ];
 
-    // Curated Main Items for Home Page Showcase
-    const featuredMainItemIds = [
-      "iced-spanish",
-      "strawberry-matcha",
-      "black-pepper-steak",
-      "beef-smash",
-      "alfredo-pasta",
-      "nutella-brownie"
-    ];
-
     // 4. State & LocalStorage Persistence
     const STORAGE_KEY = "velza_cart_v2";
     const validPages = ["home", "menu", "gallery", "reviews", "visit"];
@@ -1465,7 +1547,6 @@
       updateCafeOpenStatus();
       setInterval(updateCafeOpenStatus, 60000);
       renderReviews();
-      renderHomeFeaturedMenu();
       renderMenu();
       renderCart();
 
@@ -1477,66 +1558,55 @@
       });
     }
 
-    if (document.readyState === "loading") {
-      document.addEventListener("DOMContentLoaded", initVelzaApp);
-    } else {
-      initVelzaApp();
-    }
-
-    // 7. Reliable UTC+5 PKT Open/Closed Status (12:00 PM to 12:00 AM)
+    // 7. Live PKT Cafe Hours Status
     function updateCafeOpenStatus() {
-      const statusDot = document.getElementById("status-dot");
-      const statusText = document.getElementById("status-text");
-      if (!statusDot || !statusText) return;
+      const dotEl = document.getElementById("status-dot");
+      const textEl = document.getElementById("status-text");
+      if (!dotEl || !textEl) return;
 
-      const pktDate = new Date(Date.now() + 5 * 3600 * 1000);
-      const pktHour = pktDate.getUTCHours();
-      const isOpen = pktHour >= 12 && pktHour < 24;
+      const pktTimeStr = new Date().toLocaleTimeString("en-US", {
+        timeZone: "Asia/Karachi",
+        hour12: false,
+        hour: "2-digit",
+        minute: "2-digit"
+      });
+      const hour = parseInt(pktTimeStr.split(":")[0], 10);
 
-      if (isOpen) {
-        statusDot.className = "w-2 h-2 rounded-full bg-emerald-400 animate-pulse shrink-0";
-        statusText.textContent = "Open Now · Till 12 AM";
+      if (hour >= 12 && hour <= 23) {
+        dotEl.className = "w-2 h-2 rounded-full bg-emerald-400 animate-pulse shrink-0";
+        textEl.textContent = "Open Now · Until 12 AM";
       } else {
-        statusDot.className = "w-2 h-2 rounded-full bg-amber-400 shrink-0";
-        statusText.textContent = "Opens 12 PM PKT";
+        dotEl.className = "w-2 h-2 rounded-full bg-amber-300 shrink-0";
+        textEl.textContent = "Opens at 12:00 PM";
       }
     }
 
-    function setDefaultReservationDate() {
-      const dateInput = document.getElementById("res-date");
-      if (dateInput) {
-        const today = new Date().toISOString().split("T")[0];
-        dateInput.min = today;
-        dateInput.value = today;
-      }
-    }
-
-    // 8. Render Reviews Page (100% SVG Stars, Zero Emojis)
+    // 8. Render Google Reviews
     function renderReviews() {
       const container = document.getElementById("reviews-grid-container");
       if (!container) return;
 
       const starSvg = `<svg class="w-4 h-4 fill-amber-400 text-amber-400" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>`;
-      const fiveStars = starSvg.repeat(5);
+      const starsRow = starSvg.repeat(5);
 
       container.innerHTML = googleReviews.map(rev => `
-        <article class="bg-white rounded-3xl p-6 border border-velza-teal/20 shadow-xs hover:shadow-md transition-all flex flex-col justify-between">
-          <div>
-            <div class="flex items-start justify-between gap-3 mb-3.5">
-              <div class="flex items-center gap-3 min-w-0">
-                <div class="w-11 h-11 rounded-full ${rev.avatarBg} font-display font-bold text-base flex items-center justify-center shrink-0">
+        <article class="bg-white rounded-3xl p-6 sm:p-7 border border-velza-teal/15 shadow-xs flex flex-col justify-between gap-5">
+          <div class="space-y-4">
+            <div class="flex items-start justify-between gap-3">
+              <div class="flex items-center gap-3">
+                <div class="w-11 h-11 rounded-full ${rev.avatarBg} font-bold text-sm flex items-center justify-center shrink-0">
                   ${rev.initials}
                 </div>
-                <div class="min-w-0">
-                  <h3 class="font-bold text-sm sm:text-base text-velza-charcoal truncate">${rev.name}</h3>
-                  <p class="text-xs text-velza-slate truncate">${rev.meta}</p>
+                <div>
+                  <h3 class="font-bold text-velza-charcoal text-sm sm:text-base capitalize">${rev.name}</h3>
+                  <p class="text-xs text-velza-slate">${rev.meta}</p>
                 </div>
               </div>
-              ${rev.badge ? `<span class="px-2 py-0.5 rounded-md border text-[10px] font-bold uppercase tracking-wider shrink-0 ${rev.badgeStyle}">${rev.badge}</span>` : ""}
+              ${rev.badge ? `<span class="px-2.5 py-0.5 rounded-full border ${rev.badgeStyle} text-[10px] font-bold uppercase tracking-wider shrink-0">${rev.badge}</span>` : ""}
             </div>
 
-            <div class="flex items-center gap-2 mb-3">
-              <div class="flex items-center gap-0.5" aria-label="5 out of 5 stars">${fiveStars}</div>
+            <div class="flex items-center gap-2">
+              <div class="flex items-center gap-0.5">${starsRow}</div>
               <span class="text-xs text-velza-slate">${rev.time}</span>
             </div>
 
@@ -1545,168 +1615,35 @@
             </p>
           </div>
 
-          <div class="mt-4 pt-3.5 border-t border-velza-teal/10">
-            <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-velza-light text-velza-deep text-xs font-semibold">
-              <svg class="w-3 h-3 text-velza-teal" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
-              <span>${rev.tags}</span>
-            </span>
+          <div class="pt-3 border-t border-velza-teal/10 flex items-center justify-between text-xs text-velza-teal font-semibold">
+            <span>${rev.tags}</span>
+            <span>Google Review</span>
           </div>
         </article>
       `).join("");
     }
 
-    // Helper: Build Mobile-First Menu Item Card HTML
-    function buildMenuItemCardHtml(item) {
-      const qty = cartMap[item.id] || 0;
-      return `
-        <article class="bg-white rounded-2xl p-4 sm:p-5 border border-velza-teal/15 shadow-2xs hover:shadow-md transition-all flex items-center justify-between gap-3">
-          <div class="min-w-0">
-            <span class="inline-block text-[10px] font-bold uppercase tracking-wider text-velza-teal mb-0.5">
-              ${item.subCategory}
-            </span>
-            <h3 class="font-semibold text-sm sm:text-base text-velza-charcoal leading-snug">
-              ${item.name}
-            </h3>
-            <p class="font-display text-lg sm:text-xl font-bold text-velza-darker mt-1">
-              PKR ${item.price.toLocaleString()}
-            </p>
-          </div>
-          <div class="shrink-0 flex items-center gap-1.5 sm:gap-2">
-            <button type="button" onclick="orderSingleItemWhatsApp('${item.id}')" title="Order ${item.name} directly on WhatsApp" aria-label="Order ${item.name} on WhatsApp" class="min-h-[44px] px-3 py-2 rounded-xl bg-velza-teal hover:bg-velza-deep text-white font-bold text-xs transition-colors active:scale-95 inline-flex items-center gap-1.5 shadow-2xs">
-              <svg class="w-3.5 h-3.5 shrink-0" fill="none" stroke="currentColor" stroke-width="2.1" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
-              </svg>
-              <span>Order</span>
-            </button>
-            ${qty === 0 ? `
-              <button type="button" onclick="addToCart('${item.id}')" class="min-h-[44px] px-3 sm:px-3.5 py-2 rounded-xl bg-velza-light hover:bg-velza-darker text-velza-darker hover:text-white font-bold text-xs transition-colors active:scale-95 inline-flex items-center gap-1">
-                <svg class="w-3.5 h-3.5 shrink-0" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24"><line x1="12" x2="12" y1="5" y2="19"/><line x1="5" x2="19" y1="12" y2="12"/></svg>
-                <span>Add</span>
-              </button>
-            ` : `
-              <div class="flex items-center gap-1 bg-velza-light rounded-xl p-1 border border-velza-teal/20">
-                <button type="button" onclick="updateQty('${item.id}', -1)" class="w-8 h-8 rounded-lg bg-white text-velza-charcoal flex items-center justify-center shadow-2xs hover:bg-velza-cream transition-colors" aria-label="Decrease quantity">
-                  <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24"><line x1="5" x2="19" y1="12" y2="12"/></svg>
-                </button>
-                <span class="w-5 text-center text-xs font-bold text-velza-darker">${qty}</span>
-                <button type="button" onclick="updateQty('${item.id}', 1)" class="w-8 h-8 rounded-lg bg-velza-teal text-white flex items-center justify-center shadow-2xs hover:bg-velza-deep transition-colors" aria-label="Increase quantity">
-                  <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24"><line x1="12" x2="12" y1="5" y2="19"/><line x1="5" x2="19" y1="12" y2="12"/></svg>
-                </button>
-              </div>
-            `}
-          </div>
-        </article>
-      `;
-    }
-
-    // 9A. Render Featured Main Items on Home Page
-    function renderHomeFeaturedMenu() {
-      const container = document.getElementById("home-featured-menu");
-      if (!container) return;
-
-      const items = featuredMainItemIds
-        .map(id => menuItems.find(m => m.id === id))
-        .filter(Boolean);
-
-      container.innerHTML = items.map(buildMenuItemCardHtml).join("");
-    }
-
-    // 9B. Render Categorized Menu Sections & Bulletproof Inline Quantity Controls
-    function renderMenu() {
-      const container = document.getElementById("menu-sections-container");
-      if (!container) return;
-
-      const q = searchQuery.toLowerCase();
-      const filtered = menuItems.filter(item => {
-        const matchesCat = activeCategory === "all" || item.category === activeCategory;
-        const matchesSearch =
-          item.name.toLowerCase().includes(q) ||
-          item.subCategory.toLowerCase().includes(q);
-        return matchesCat && matchesSearch;
-      });
-
-      if (filtered.length === 0) {
-        container.innerHTML = `
-          <div class="text-center py-14 px-4 bg-white rounded-3xl border border-velza-teal/15 shadow-xs">
-            <p class="font-display text-2xl font-bold text-velza-charcoal">No matching menu items found</p>
-            <p class="text-sm text-velza-slate mt-1">Try clearing your search or switching category tabs.</p>
-            <button type="button" onclick="clearSearch(); filterMenu('all');" class="mt-4 min-h-[44px] px-5 py-2 rounded-full bg-velza-teal text-white font-bold text-xs">
-              Reset Filters
-            </button>
-          </div>
-        `;
-        return;
-      }
-
-      const groups = [];
-      const groupMap = {};
-      filtered.forEach(item => {
-        if (!groupMap[item.subCategory]) {
-          groupMap[item.subCategory] = {
-            subCategory: item.subCategory,
-            items: []
-          };
-          groups.push(groupMap[item.subCategory]);
-        }
-        groupMap[item.subCategory].items.push(item);
-      });
-
-      container.innerHTML = groups.map(group => {
-        const showSignatureDipsBanner = group.subCategory === "Pasta";
-        return `
-          <section class="space-y-4">
-            <div class="flex items-center gap-3">
-              <h2 class="font-display text-2xl sm:text-3xl font-bold text-velza-darker tracking-wide uppercase shrink-0">
-                ${group.subCategory}
-              </h2>
-              <div class="h-px flex-1 bg-velza-teal/25"></div>
-              <span class="text-xs font-semibold text-velza-slate shrink-0">${group.items.length} items</span>
-            </div>
-
-            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3 sm:gap-4">
-              ${group.items.map(buildMenuItemCardHtml).join("")}
-            </div>
-
-            ${showSignatureDipsBanner ? `
-              <div class="mt-4 p-4 rounded-2xl bg-velza-light border border-velza-teal/25 flex flex-col sm:flex-row items-center justify-between gap-2 text-center sm:text-left">
-                <div class="flex flex-wrap items-center justify-center sm:justify-start gap-2">
-                  <span class="px-2.5 py-1 rounded-full bg-velza-darker text-velza-goldlight text-[10px] font-bold uppercase tracking-widest">Signature Dips</span>
-                  <span class="font-display font-bold text-sm sm:text-base text-velza-charcoal tracking-wide">DYNAMITE &nbsp;|&nbsp; HONEY MUSTARD</span>
-                </div>
-                <button type="button" onclick="addToCart('signature-dips')" class="min-h-[38px] px-4 py-1.5 rounded-xl bg-white hover:bg-velza-teal text-velza-darker hover:text-white text-xs font-bold border border-velza-teal/20 transition-colors">
-                  + Add Dips (Rs. 120)
-                </button>
-              </div>
-            ` : ""}
-          </section>
-        `;
-      }).join("");
-    }
-
-    function filterMenu(category, syncUrl = true) {
-      const validCats = ["all", "cold-beverages", "coffee-tea", "savory-mains", "desserts-bakery", "cakes-addons"];
-      activeCategory = validCats.includes(category) ? category : "all";
+    // 9. Menu Filtering, Search & Inline Quantity Controls
+    function filterMenu(category, updateHash = true) {
+      activeCategory = category;
 
       document.querySelectorAll(".menu-tab").forEach(btn => {
-        if (btn.dataset.category === activeCategory) {
-          btn.className = "menu-tab active snap-start shrink-0 min-h-[42px] px-4 py-2 rounded-full text-xs sm:text-sm font-semibold transition-all bg-velza-teal text-white shadow-xs";
-        } else {
-          btn.className = "menu-tab snap-start shrink-0 min-h-[42px] px-4 py-2 rounded-full text-xs sm:text-sm font-semibold transition-all bg-white text-velza-charcoal hover:bg-velza-light border border-velza-teal/15";
-        }
+        const isCurrent = btn.dataset.category === category;
+        btn.className = isCurrent
+          ? "menu-tab active snap-start shrink-0 min-h-[42px] px-4 py-2 rounded-full text-xs sm:text-sm font-semibold transition-all bg-velza-teal text-white shadow-xs"
+          : "menu-tab snap-start shrink-0 min-h-[42px] px-4 py-2 rounded-full text-xs sm:text-sm font-semibold transition-all bg-white text-velza-charcoal hover:bg-velza-light border border-velza-teal/15";
       });
 
-      if (syncUrl && activePage === "menu") {
-        const nextHash = activeCategory === "all" ? "#menu" : `#menu?cat=${activeCategory}`;
-        if (window.location.hash !== nextHash) {
-          history.replaceState(null, "", nextHash);
-        }
+      if (updateHash && activePage === "menu") {
+        const targetHash = category === "all" ? "#menu" : `#menu?cat=${encodeURIComponent(category)}`;
+        history.replaceState(null, "", targetHash);
       }
 
       renderMenu();
     }
 
-    function searchMenu(val) {
-      searchQuery = val.trim();
+    function searchMenu(query) {
+      searchQuery = (query || "").trim().toLowerCase();
       const clearBtn = document.getElementById("clear-search-btn");
       if (clearBtn) {
         if (searchQuery.length > 0) {
@@ -1726,44 +1663,124 @@
       searchMenu("");
     }
 
-    // 10. Bulletproof Order Tray Management
-    function orderSingleItemWhatsApp(id) {
-      const item = menuItems.find(i => i.id === id);
-      if (!item) return;
+    function renderMenu() {
+      const container = document.getElementById("menu-sections-container");
+      if (!container) return;
 
-      const qty = cartMap[id] && cartMap[id] > 0 ? cartMap[id] : 1;
-      const subtotal = (item.price * qty).toLocaleString();
-      const message =
-        `Assalam-o-Alaikum VELZA Artisanal Café! I would like to order:\n` +
-        `• ${qty}x ${item.name} (${item.subCategory}) — PKR ${subtotal}\n\n` +
-        `Please confirm availability. Thank you!`;
+      const filtered = menuItems.filter(item => {
+        const matchesCat = activeCategory === "all" || item.category === activeCategory;
+        const matchesQuery =
+          !searchQuery ||
+          item.name.toLowerCase().includes(searchQuery) ||
+          item.subCategory.toLowerCase().includes(searchQuery);
+        return matchesCat && matchesQuery;
+      });
 
-      const waUrl = `https://wa.me/923127099198?text=${encodeURIComponent(message)}`;
-      window.open(waUrl, "_blank", "noopener,noreferrer");
+      if (filtered.length === 0) {
+        container.innerHTML = `
+          <div class="text-center py-14 px-4 bg-white rounded-3xl border border-velza-teal/15">
+            <h3 class="font-display text-2xl font-bold text-velza-charcoal">No matching menu items</h3>
+            <p class="text-sm text-velza-slate mt-1.5">Try searching another keyword or reset your category filter.</p>
+            <button type="button" onclick="clearSearch(); filterMenu('all');" class="mt-5 min-h-[44px] px-6 py-2.5 rounded-full bg-velza-teal text-white font-bold text-xs sm:text-sm">
+              Reset Filters
+            </button>
+          </div>
+        `;
+        return;
+      }
+
+      const grouped = {};
+      filtered.forEach(item => {
+        if (!grouped[item.subCategory]) {
+          grouped[item.subCategory] = [];
+        }
+        grouped[item.subCategory].push(item);
+      });
+
+      container.innerHTML = Object.keys(grouped).map(subCat => {
+        const itemsHtml = grouped[subCat].map(item => {
+          const qty = cartMap[item.id] || 0;
+          const actionHtml = qty > 0
+            ? `
+              <div class="inline-flex items-center gap-1.5 bg-velza-light rounded-xl p-1 border border-velza-teal/20">
+                <button type="button" onclick="updateCartQty('${item.id}', -1)" class="w-8 h-8 rounded-lg bg-white text-velza-charcoal hover:bg-velza-teal hover:text-white font-bold flex items-center justify-center transition-colors" aria-label="Decrease quantity">&minus;</button>
+                <span class="w-7 text-center text-sm font-bold text-velza-charcoal">${qty}</span>
+                <button type="button" onclick="updateCartQty('${item.id}', 1)" class="w-8 h-8 rounded-lg bg-velza-teal text-white hover:bg-velza-deep font-bold flex items-center justify-center transition-colors" aria-label="Increase quantity">+</button>
+              </div>
+            `
+            : `
+              <button type="button" onclick="addToCart('${item.id}')" class="min-h-[40px] px-4 py-2 rounded-xl bg-velza-light hover:bg-velza-teal text-velza-darker hover:text-white font-bold text-xs sm:text-sm transition-all active:scale-95 inline-flex items-center gap-1.5">
+                <span>+ Add</span>
+              </button>
+            `;
+
+          return `
+            <div class="bg-white rounded-2xl p-4 sm:p-5 border border-velza-teal/15 hover:border-velza-teal/40 shadow-2xs flex items-center justify-between gap-3 transition-all">
+              <div class="min-w-0">
+                <h4 class="font-bold text-velza-charcoal text-sm sm:text-base">${item.name}</h4>
+                <p class="font-display text-lg font-bold text-velza-teal mt-0.5">Rs. ${item.price.toLocaleString()}</p>
+              </div>
+              <div class="flex items-center gap-2 shrink-0">
+                ${actionHtml}
+                <button type="button" onclick="quickOrderItemWhatsApp('${item.id}')" title="Quick Order via WhatsApp" aria-label="Quick Order ${item.name} via WhatsApp" class="min-h-[40px] px-3 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs shadow-2xs transition-all active:scale-95 inline-flex items-center gap-1.5">
+                  <svg class="w-3.5 h-3.5 shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+                  <span>Order</span>
+                </button>
+              </div>
+            </div>
+          `;
+        }).join("");
+
+        return `
+          <div>
+            <div class="flex items-center justify-between mb-4 pb-2 border-b border-velza-teal/15">
+              <h3 class="font-display text-2xl sm:text-3xl font-bold text-velza-charcoal">${subCat}</h3>
+              <span class="text-xs font-bold uppercase tracking-wider text-velza-slate">${grouped[subCat].length} items</span>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3.5 sm:gap-4">
+              ${itemsHtml}
+            </div>
+          </div>
+        `;
+      }).join("");
     }
 
-    function addToCart(id) {
-      const item = menuItems.find(i => i.id === id);
+    // 10. Order Tray & WhatsApp Checkout
+    function quickOrderItemWhatsApp(itemId) {
+      const item = menuItems.find(m => m.id === itemId);
       if (!item) return;
 
-      cartMap[id] = (cartMap[id] || 0) + 1;
+      const qty = cartMap[item.id] || 1;
+      const total = item.price * qty;
+
+      let message = `*QUICK ORDER — VELZA BAHAWALPUR*\n`;
+      message += `• *Item:* ${item.name} (${item.subCategory})\n`;
+      message += `• *Quantity:* ${qty}\n`;
+      message += `• *Estimated Total:* Rs. ${total.toLocaleString()}\n`;
+      message += `\nPlease confirm availability & preparation time.`;
+
+      window.open(`https://wa.me/923127099198?text=${encodeURIComponent(message)}`, "_blank", "noopener,noreferrer");
+    }
+
+    function addToCart(itemId) {
+      const item = menuItems.find(m => m.id === itemId);
+      if (!item) return;
+      cartMap[itemId] = (cartMap[itemId] || 0) + 1;
       saveCartToStorage();
-      renderHomeFeaturedMenu();
       renderMenu();
       renderCart();
-      showToast(`Added "${item.name}" to tray`);
+      showToast(`Added ${item.name} to tray`);
     }
 
-    function updateQty(id, delta) {
-      if (!cartMap[id]) return;
-      const nextQty = cartMap[id] + delta;
-      if (nextQty <= 0) {
-        delete cartMap[id];
+    function updateCartQty(itemId, delta) {
+      if (!cartMap[itemId]) return;
+      const next = cartMap[itemId] + delta;
+      if (next <= 0) {
+        delete cartMap[itemId];
       } else {
-        cartMap[id] = nextQty;
+        cartMap[itemId] = next;
       }
       saveCartToStorage();
-      renderHomeFeaturedMenu();
       renderMenu();
       renderCart();
     }
@@ -1771,67 +1788,51 @@
     function clearCart() {
       cartMap = {};
       saveCartToStorage();
-      renderHomeFeaturedMenu();
       renderMenu();
       renderCart();
       showToast("Order tray cleared");
     }
 
-    function getCartItemsList() {
-      const list = [];
-      Object.keys(cartMap).forEach(id => {
-        const item = menuItems.find(m => m.id === id);
-        if (item && cartMap[id] > 0) {
-          list.push({ ...item, qty: cartMap[id] });
-        }
-      });
-      return list;
-    }
-
     function renderCart() {
       const container = document.getElementById("cart-items-container");
-      const badgeDesktop = document.getElementById("cart-badge-desktop");
-      const badgeMobile = document.getElementById("cart-badge-mobile");
-      const menuHeaderCount = document.getElementById("menu-header-tray-count");
-      const bannerCount = document.getElementById("banner-cart-count");
       const totalEl = document.getElementById("cart-total");
       const sendBtn = document.getElementById("send-wa-order-btn");
       const clearBtn = document.getElementById("clear-tray-btn");
 
-      if (!container || !totalEl || !sendBtn) return;
+      const entries = Object.keys(cartMap)
+        .map(id => {
+          const item = menuItems.find(m => m.id === id);
+          return item ? { ...item, qty: cartMap[id] } : null;
+        })
+        .filter(Boolean);
 
-      const items = getCartItemsList();
-      const totalQty = items.reduce((sum, i) => sum + i.qty, 0);
-      const totalPrice = items.reduce((sum, i) => sum + i.price * i.qty, 0);
+      const totalQty = entries.reduce((sum, e) => sum + e.qty, 0);
+      const totalPrice = entries.reduce((sum, e) => sum + e.price * e.qty, 0);
 
-      if (badgeDesktop) badgeDesktop.textContent = String(totalQty);
-      if (badgeMobile) badgeMobile.textContent = String(totalQty);
-      if (menuHeaderCount) menuHeaderCount.textContent = String(totalQty);
-      if (bannerCount) bannerCount.textContent = String(totalQty);
-      totalEl.textContent = `Rs. ${totalPrice.toLocaleString()}`;
-      sendBtn.disabled = items.length === 0;
+      ["cart-badge-desktop", "cart-badge-mobile", "menu-header-tray-count", "banner-cart-count"].forEach(badgeId => {
+        const el = document.getElementById(badgeId);
+        if (el) el.textContent = String(totalQty);
+      });
 
+      if (totalEl) totalEl.textContent = `Rs. ${totalPrice.toLocaleString()}`;
+      if (sendBtn) sendBtn.disabled = entries.length === 0;
       if (clearBtn) {
-        if (items.length > 0) {
-          clearBtn.classList.remove("hidden");
-        } else {
-          clearBtn.classList.add("hidden");
-        }
+        clearBtn.classList.toggle("hidden", entries.length === 0);
       }
 
-      if (items.length === 0) {
+      if (!container) return;
+
+      if (entries.length === 0) {
         container.innerHTML = `
-          <div class="h-full flex flex-col items-center justify-center text-center py-10">
-            <div class="w-14 h-14 rounded-2xl bg-velza-light text-velza-teal flex items-center justify-center mb-3">
-              <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z" />
-                <line x1="3" x2="21" y1="6" y2="6" />
-                <path d="M16 10a4 4 0 0 1-8 0" />
-              </svg>
+          <div class="text-center py-12 px-4 space-y-3">
+            <div class="w-14 h-14 rounded-2xl bg-velza-light text-velza-teal mx-auto flex items-center justify-center">
+              <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><line x1="3" x2="21" y1="6" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
             </div>
-            <h4 class="font-display font-bold text-xl text-velza-charcoal">Your tray is empty</h4>
-            <p class="text-xs sm:text-sm text-velza-slate max-w-xs mt-1">Browse the VELZA menu to add specialty coffee, savory mains, or fresh desserts.</p>
-            <button type="button" onclick="toggleOrderDrawer(false); navigateTo('menu');" class="mt-4 min-h-[42px] px-5 py-2 rounded-full bg-velza-teal text-white font-bold text-xs">
+            <h4 class="font-display text-2xl font-bold text-velza-charcoal">Your tray is empty</h4>
+            <p class="text-xs sm:text-sm text-velza-slate max-w-xs mx-auto">
+              Browse our specialty coffees, chillers, steaks, and desserts to build your WhatsApp order.
+            </p>
+            <button type="button" onclick="toggleOrderDrawer(false); navigateTo('menu');" class="mt-2 min-h-[44px] px-5 py-2.5 rounded-full bg-velza-teal text-white font-bold text-xs sm:text-sm">
               Explore Menu
             </button>
           </div>
@@ -1839,181 +1840,192 @@
         return;
       }
 
-      container.innerHTML = items.map(item => `
+      container.innerHTML = entries.map(entry => `
         <div class="flex items-center justify-between gap-3 p-3.5 rounded-2xl bg-velza-cream border border-velza-teal/15">
           <div class="min-w-0">
-            <h4 class="font-semibold text-sm text-velza-charcoal truncate">${item.name}</h4>
-            <p class="text-xs text-velza-slate mt-0.5">${item.subCategory} · Rs. ${item.price.toLocaleString()} each</p>
+            <p class="font-bold text-sm text-velza-charcoal truncate">${entry.name}</p>
+            <p class="text-xs text-velza-slate">Rs. ${entry.price.toLocaleString()} each</p>
           </div>
-          <div class="flex items-center gap-1.5 shrink-0">
-            <button type="button" onclick="updateQty('${item.id}', -1)" class="w-9 h-9 rounded-lg bg-white text-velza-charcoal flex items-center justify-center shadow-2xs border border-velza-teal/15" aria-label="Decrease quantity">
-              <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24"><line x1="5" x2="19" y1="12" y2="12"/></svg>
-            </button>
-            <span class="w-6 text-center text-sm font-bold text-velza-charcoal">${item.qty}</span>
-            <button type="button" onclick="updateQty('${item.id}', 1)" class="w-9 h-9 rounded-lg bg-velza-teal text-white flex items-center justify-center" aria-label="Increase quantity">
-              <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24"><line x1="12" x2="12" y1="5" y2="19"/><line x1="5" x2="19" y1="12" y2="12"/></svg>
-            </button>
+          <div class="flex items-center gap-2 shrink-0">
+            <div class="inline-flex items-center gap-1 bg-white rounded-xl p-1 border border-velza-teal/20">
+              <button type="button" onclick="updateCartQty('${entry.id}', -1)" class="w-7 h-7 rounded-lg hover:bg-velza-light font-bold text-velza-charcoal flex items-center justify-center">&minus;</button>
+              <span class="w-6 text-center text-xs font-bold text-velza-charcoal">${entry.qty}</span>
+              <button type="button" onclick="updateCartQty('${entry.id}', 1)" class="w-7 h-7 rounded-lg bg-velza-teal text-white font-bold flex items-center justify-center">+</button>
+            </div>
+            <span class="w-16 text-right font-bold text-xs sm:text-sm text-velza-darker">
+              Rs. ${(entry.price * entry.qty).toLocaleString()}
+            </span>
           </div>
         </div>
       `).join("");
     }
 
-    function sendOrderToWhatsApp() {
-      const items = getCartItemsList();
-      if (items.length === 0) return;
-
-      const orderTypeEl = document.getElementById("order-type");
-      const nameEl = document.getElementById("order-customer-name");
-      const notesEl = document.getElementById("order-notes");
-
-      const orderType = orderTypeEl ? orderTypeEl.value : "Takeaway / Self-Pickup";
-      const customerName = nameEl ? nameEl.value.trim() : "";
-      const notes = notesEl ? notesEl.value.trim() : "";
-      const totalPrice = items.reduce((sum, i) => sum + i.price * i.qty, 0);
-
-      let message = `Assalam-o-Alaikum *VELZA Bahawalpur*!\n`;
-      if (customerName) {
-        message += `*Name:* ${customerName}\n`;
-      }
-      message += `*Order Type:* ${orderType}\n\n`;
-      message += `*Order Details:*\n`;
-
-      items.forEach((item, index) => {
-        message += `${index + 1}. ${item.name} x ${item.qty} — Rs. ${(item.price * item.qty).toLocaleString()}\n`;
-      });
-
-      message += `\n*Estimated Total:* Rs. ${totalPrice.toLocaleString()}\n`;
-      if (notes) {
-        message += `*Notes:* ${notes}\n`;
-      }
-      message += `\nPlease confirm availability and preparation time. Thank you!`;
-
-      const waUrl = `https://wa.me/923127099198?text=${encodeURIComponent(message)}`;
-      window.open(waUrl, "_blank", "noopener,noreferrer");
-    }
-
-    // 11. Table Reservation Form
-    function submitReservation(event) {
-      event.preventDefault();
-      const name = document.getElementById("res-name").value.trim();
-      const guests = document.getElementById("res-guests").value;
-      const date = document.getElementById("res-date").value;
-      const time = document.getElementById("res-time").value;
-      const notes = document.getElementById("res-notes").value.trim();
-
-      let message = `Assalam-o-Alaikum *VELZA Bahawalpur*!\n`;
-      message += `I would like to reserve a table:\n\n`;
-      message += `- *Name:* ${name}\n`;
-      message += `- *Guests:* ${guests}\n`;
-      message += `- *Date:* ${date}\n`;
-      message += `- *Time:* ${time}\n`;
-      if (notes) {
-        message += `- *Notes:* ${notes}\n`;
-      }
-      message += `\nLooking forward to visiting Model Town B!`;
-
-      const waUrl = `https://wa.me/923127099198?text=${encodeURIComponent(message)}`;
-      window.open(waUrl, "_blank", "noopener,noreferrer");
-      showToast("Opening WhatsApp to confirm your table");
-    }
-
-    // 12. Drawer, Lightbox & Utilities
     function toggleOrderDrawer(open) {
-      const drawer = document.getElementById("order-drawer");
       const backdrop = document.getElementById("order-drawer-backdrop");
-      if (!drawer || !backdrop) return;
+      const drawer = document.getElementById("order-drawer");
+      if (!backdrop || !drawer) return;
 
       if (open) {
         backdrop.classList.remove("hidden");
-        drawer.classList.remove("translate-y-full", "md:translate-x-full");
+        requestAnimationFrame(() => {
+          drawer.classList.remove("translate-y-full", "md:translate-x-full");
+        });
       } else {
-        backdrop.classList.add("hidden");
         drawer.classList.add("translate-y-full", "md:translate-x-full");
+        setTimeout(() => {
+          backdrop.classList.add("hidden");
+        }, 280);
       }
     }
 
+    function sendOrderToWhatsApp() {
+      const entries = Object.keys(cartMap)
+        .map(id => {
+          const item = menuItems.find(m => m.id === id);
+          return item ? { ...item, qty: cartMap[id] } : null;
+        })
+        .filter(Boolean);
+
+      if (entries.length === 0) return;
+
+      const orderType = document.getElementById("order-type")?.value || "Takeaway / Self-Pickup";
+      const customerName = document.getElementById("order-customer-name")?.value.trim();
+      const notes = document.getElementById("order-notes")?.value.trim();
+      const total = entries.reduce((sum, e) => sum + e.price * e.qty, 0);
+
+      let message = `*NEW ORDER — VELZA BAHAWALPUR*\n`;
+      message += `• *Type:* ${orderType}\n`;
+      if (customerName) message += `• *Name:* ${customerName}\n`;
+      message += `\n*Items:*\n`;
+      entries.forEach((e, idx) => {
+        message += `${idx + 1}. ${e.name} x${e.qty} — Rs. ${(e.price * e.qty).toLocaleString()}\n`;
+      });
+      message += `\n*Estimated Total:* Rs. ${total.toLocaleString()}`;
+      if (notes) message += `\n*Notes:* ${notes}`;
+
+      const url = `https://wa.me/923127099198?text=${encodeURIComponent(message)}`;
+      window.open(url, "_blank", "noopener,noreferrer");
+    }
+
+    // 11. Table Reservation & Address Utilities
+    function setDefaultReservationDate() {
+      const dateInput = document.getElementById("res-date");
+      if (!dateInput) return;
+      const today = new Date().toISOString().split("T")[0];
+      dateInput.min = today;
+      dateInput.value = today;
+    }
+
+    function submitReservation(event) {
+      event.preventDefault();
+      const name = document.getElementById("res-name")?.value.trim() || "Guest";
+      const guests = document.getElementById("res-guests")?.value || "2 Guests";
+      const date = document.getElementById("res-date")?.value || "";
+      const time = document.getElementById("res-time")?.value || "08:00 PM";
+      const notes = document.getElementById("res-notes")?.value.trim();
+
+      let msg = `*TABLE RESERVATION — VELZA BAHAWALPUR*\n`;
+      msg += `• *Name:* ${name}\n`;
+      msg += `• *Guests:* ${guests}\n`;
+      msg += `• *Date:* ${date}\n`;
+      msg += `• *Time:* ${time}\n`;
+      if (notes) msg += `• *Special Request:* ${notes}\n`;
+
+      window.open(`https://wa.me/923127099198?text=${encodeURIComponent(msg)}`, "_blank", "noopener,noreferrer");
+    }
+
+    function copyAddress() {
+      const address = "Fateh Chowk, near Ghalla Mandi Gate Number 1, Model Town B, Bahawalpur, Pakistan";
+      const textarea = document.createElement("textarea");
+      textarea.value = address;
+      textarea.style.position = "fixed";
+      textarea.style.opacity = "0";
+      document.body.appendChild(textarea);
+      textarea.select();
+      try {
+        document.execCommand("copy");
+        const label = document.getElementById("copy-addr-label");
+        if (label) {
+          label.textContent = "Address Copied!";
+          setTimeout(() => {
+            label.textContent = "Copy Address";
+          }, 2200);
+        }
+        showToast("Address copied to clipboard");
+      } catch (e) {
+        showToast("Fateh Chowk, Model Town B, Bahawalpur");
+      }
+      document.body.removeChild(textarea);
+    }
+
+    // 12. Mobile Menu & Lightbox Gallery
     function toggleMobileMenu() {
       const menu = document.getElementById("mobile-menu");
       if (menu) menu.classList.toggle("hidden");
     }
 
     function openLightbox(index) {
-      currentLightboxIndex = index;
-      updateLightboxView();
-      const modal = document.getElementById("photo-lightbox");
-      if (modal) {
-        modal.classList.remove("hidden");
-        document.body.style.overflow = "hidden";
-      }
+      currentLightboxIndex = (index + galleryPhotos.length) % galleryPhotos.length;
+      updateLightboxUI();
+      const lightbox = document.getElementById("photo-lightbox");
+      if (lightbox) lightbox.classList.remove("hidden");
     }
 
     function closeLightbox() {
-      const modal = document.getElementById("photo-lightbox");
-      if (modal) {
-        modal.classList.add("hidden");
-        document.body.style.overflow = "";
-      }
+      const lightbox = document.getElementById("photo-lightbox");
+      if (lightbox) lightbox.classList.add("hidden");
     }
 
     function navigateLightbox(step) {
       currentLightboxIndex = (currentLightboxIndex + step + galleryPhotos.length) % galleryPhotos.length;
-      updateLightboxView();
+      updateLightboxUI();
     }
 
-    function updateLightboxView() {
-      const item = galleryPhotos[currentLightboxIndex];
-      const imgEl = document.getElementById("lightbox-image");
-      const titleEl = document.getElementById("lightbox-title");
-      const subEl = document.getElementById("lightbox-subtitle");
-      const countEl = document.getElementById("lightbox-counter");
+    function updateLightboxUI() {
+      const photo = galleryPhotos[currentLightboxIndex];
+      if (!photo) return;
+      const img = document.getElementById("lightbox-image");
+      const title = document.getElementById("lightbox-title");
+      const subtitle = document.getElementById("lightbox-subtitle");
+      const counter = document.getElementById("lightbox-counter");
 
-      if (imgEl && item) {
-        imgEl.src = item.src;
-        imgEl.alt = item.title;
+      if (img) {
+        img.src = photo.src;
+        img.alt = photo.title;
       }
-      if (titleEl && item) titleEl.textContent = item.title;
-      if (subEl && item) subEl.textContent = item.subtitle;
-      if (countEl) countEl.textContent = `${currentLightboxIndex + 1} / ${galleryPhotos.length}`;
+      if (title) title.textContent = photo.title;
+      if (subtitle) subtitle.textContent = photo.subtitle;
+      if (counter) counter.textContent = `${currentLightboxIndex + 1} / ${galleryPhotos.length}`;
     }
 
-    document.addEventListener("keydown", function (e) {
-      const modal = document.getElementById("photo-lightbox");
-      if (!modal || modal.classList.contains("hidden")) return;
+    document.addEventListener("keydown", e => {
+      const lightbox = document.getElementById("photo-lightbox");
+      if (!lightbox || lightbox.classList.contains("hidden")) return;
       if (e.key === "Escape") closeLightbox();
-      if (e.key === "ArrowRight") navigateLightbox(1);
       if (e.key === "ArrowLeft") navigateLightbox(-1);
+      if (e.key === "ArrowRight") navigateLightbox(1);
     });
 
-    function copyAddress() {
-      const address = "Fateh Chowk, near Ghalla Mandi Gate Number 1, Model Town B, Bahawalpur, Pakistan";
-      const tempInput = document.createElement("textarea");
-      tempInput.value = address;
-      document.body.appendChild(tempInput);
-      tempInput.select();
-      document.execCommand("copy");
-      document.body.removeChild(tempInput);
-
-      const label = document.getElementById("copy-addr-label");
-      if (label) label.textContent = "Address Copied";
-      showToast("VELZA address copied to clipboard");
-      setTimeout(() => {
-        if (label) label.textContent = "Copy Address";
-      }, 2500);
-    }
-
-    let toastTimeout;
-    function showToast(text) {
+    // 13. Toast Feedback Helper
+    let toastTimer = null;
+    function showToast(message) {
       const toast = document.getElementById("toast");
-      const msg = document.getElementById("toast-message");
-      if (!toast || !msg) return;
+      const msgEl = document.getElementById("toast-message");
+      if (!toast || !msgEl) return;
 
-      msg.textContent = text;
+      msgEl.textContent = message;
       toast.classList.remove("opacity-0", "translate-y-3");
-      clearTimeout(toastTimeout);
-      toastTimeout = setTimeout(() => {
+      toast.classList.add("opacity-100", "translate-y-0");
+
+      if (toastTimer) clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
         toast.classList.add("opacity-0", "translate-y-3");
-      }, 2600);
+        toast.classList.remove("opacity-100", "translate-y-0");
+      }, 2400);
     }
+
+    // Boot Application
+    window.addEventListener("DOMContentLoaded", initVelzaApp);
   </script>
 </body>
 </html>
